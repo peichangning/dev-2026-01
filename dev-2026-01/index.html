@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskManager - 任务管理系统</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <!-- 顶部区域：标题、搜索、新建按钮 -->
+    <header class="header">
+        <div class="header-title">TaskManager</div>
+        <div class="header-search">
+            <input type="text" placeholder="搜索任务..." class="search-input">
+        </div>
+        <button class="new-task-btn">新建任务</button>
+    </header>
+
+    <!-- 主体容器：侧边导航 + 主内容 -->
+    <div class="container">
+        <!-- 左侧导航区域 -->
+        <nav class="sidebar">
+            <ul class="nav-list">
+                <li class="nav-item" tabindex="0">
+                    <span class="nav-icon">📊</span>
+                    <span>Dashboard</span>
+                </li>
+                <li class="nav-item active" tabindex="0">
+                    <span class="nav-icon">📋</span>
+                    <span>My Tasks</span>
+                </li>
+                <li class="nav-item" tabindex="0">
+                    <span class="nav-icon">⚙️</span>
+                    <span>Settings</span>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- 主内容区域 -->
+        <main class="main-content">
+            <h1 class="page-title">我的任务</h1>
+
+            <!-- 数据卡片区 -->
+            <section class="stats-cards">
+                <div class="card">
+                    <div class="card-title">今日待办</div>
+                    <div class="card-value">8</div>
+                    <div class="card-desc">还有8个任务待完成</div>
+                </div>
+                <div class="card">
+                    <div class="card-title">已完成任务</div>
+                    <div class="card-value">24</div>
+                    <div class="card-desc">本周已完成24个任务</div>
+                </div>
+            </section>
+
+            <!-- 任务列表区 -->
+            <section class="task-section">
+                <h2 class="section-title">任务列表</h2>
+                <div class="task-list">
+                    <!-- 任务1：进行中 -->
+                    <div class="task-item">
+                        <div class="task-info">
+                            <h3 class="task-name">完成深度学习作业</h3>
+                            <p class="task-date">截止日期：2026-04-25</p>
+                        </div>
+                        <span class="task-status status-in-progress">进行中</span>
+                    </div>
+                    <!-- 任务2：已完成 -->
+                    <div class="task-item">
+                        <div class="task-info">
+                            <h3 class="task-name">整理项目文档</h3>
+                            <p class="task-date">截止日期：2026-04-23</p>
+                        </div>
+                        <span class="task-status status-completed">已完成</span>
+                    </div>
+                    <!-- 任务3：进行中 -->
+                    <div class="task-item">
+                        <div class="task-info">
+                            <h3 class="task-name">前端页面开发</h3>
+                            <p class="task-date">截止日期：2026-04-26</p>
+                        </div>
+                        <span class="task-status status-in-progress">进行中</span>
+                    </div>
+                    <!-- 任务4：已完成 -->
+                    <div class="task-item">
+                        <div class="task-info">
+                            <h3 class="task-name">代码评审</h3>
+                            <p class="task-date">截止日期：2026-04-22</p>
+                        </div>
+                        <span class="task-status status-completed">已完成</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 附加信息模块：团队成员 -->
+            <section class="team-section">
+                <h2 class="section-title">团队成员</h2>
+                <div class="team-members">
+                    <div class="member-item">
+                        <div class="member-avatar">A</div>
+                        <span class="member-name">张三</span>
+                    </div>
+                    <div class="member-item">
+                        <div class="member-avatar">B</div>
+                        <span class="member-name">李四</span>
+                    </div>
+                    <div class="member-item">
+                        <div class="member-avatar">C</div>
+                        <span class="member-name">王五</span>
+                    </div>
+                    <div class="member-item">
+                        <div class="member-avatar">D</div>
+                        <span class="member-name">赵六</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
